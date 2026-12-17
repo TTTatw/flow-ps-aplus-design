@@ -4,7 +4,28 @@
 
 ---
 
-## 一、Flow 提示词 5 条铁律（决定素材能不能进 PS 长期复利）
+## 一、导演级「6 维去 AI 感（Anti-AI）」人物与外景提示词法则（严禁偷懒！）
+
+> **核心禁令**：严禁写出 `a woman wearing the reference swimsuit on a beach, smiling, warm sunlight, 35mm film` 这种**偷懒版泛泛提示词**！只要省掉人物选角、微表情、重心动作、三层景深与光质细节，AI 必然输出“磨皮假笑塑料网红 + 假平光蓝海”。
+
+生成**任何含模特或生活场景的 Flow 提示词**，必须逐项写透以下 **6 个电影导演级维度**：
+
+| 维度 | 必须刻画的具体内容 | 反偷懒关键英文词库（按需组合） |
+| :--- | :--- | :--- |
+| **1. 产品适配选角（Casting）** | 按单款 DNA 定制具体骨相、年龄感、肤色、发质与真实身材（绝不用通用 `a female model`）：复古波点配微雀斑+慵懒湿发低丸子头；收腹大码配真实丰腴沙漏/自然微肉感体态；运动冲浪配紧致肩背线条与阳光小麦肌 | `sun-kissed Mediterranean woman in her late 20s`, `light sun freckles across nose and shoulders`, `effortlessly messy damp low bun with loose flyaway strands`, `authentic athletic-curvy / fuller realistic build`, `natural unretouched body contours` |
+| **2. 抓拍微表情与视线（Micro-Expression & Gaze）** | **严禁死盯镜头对称假笑**！写出眼神落点 + 真实瞬间反应：迎强光微眯眼抬手挡光、刚拨开风吹碎发嘴角自然微张、视线落在镜头外；双人同框时**彼此侧头对视大笑，不齐刷刷盯镜头** | `squinting slightly against bright afternoon sun`, `genuine unposed half-smile gazing off-camera`, `lips slightly parted in relaxed candid moment`, `two friends sharing an authentic mid-laugh looking at each other rather than staring at the lens` |
+| **3. 肢体重心与受力交互（Weight & Action）** | 打破僵直木偶站姿：明确重心落在哪条腿、手部正在接触什么真实材质/道具、身体扭转角度与动态趋势 | `weight shifted onto front leg mid-stride`, `one hand shielding eyes while the other casually holds a rumpled linen wrap`, `leaning one elbow against sun-warmed rough limestone`, `caught mid-turn over the shoulder` |
+| **4. 前/中/后三层物理景深（3-Layer Depth）** | 拒绝空洞 `on a beach`：明确**前景遮挡虚化 + 中景材质互动面 + 远景环境层次** | `softly out-of-focus palm frond framing the foreground corner`, `weathered saltwater-darkened coastal rocks / rumpled red-and-white striped cotton towel in midground`, `gently overexposed sunlit Mediterranean stone terrace and sparkling sea in background` |
+| **5. 硬光斑驳影 + 真实皮肤物理纹理（Light & Real Skin）** | 杀掉 AI 塑料蜡像感的核心武器：**明确硬光入射角 + 斑驳树影/百叶影落在锁骨/腰侧/墙面 + 真实毛孔、海水/防晒油微湿高光、逆光发丝** | `raking 30-degree late-afternoon sunlight from upper-left`, `crisp dappled palm-leaf shadows falling diagonally across collarbone and wall`, `visible natural skin pores`, `glistening saltwater sheen on shoulders`, `backlit golden rim light on stray hairs` |
+| **6. 真实胶片光学 + 强制去 AI 负面锁（Optics & Anti-AI Lock）** | 写实相机焦段、非居中杂志构图、水花/衣角轻微动态虚化，并在句尾附加防磨皮塑料感约束 | `shot on Contax G2 / Leica M6 35mm Kodak Portra 400, 50mm f/2 lens, candid editorial off-center framing, subtle organic film grain, no airbrushed skin, no plastic sheen, no catalog posed stare, no HDR over-sharpening` |
+
+### 偷懒版 vs 导演级实拍版一眼对照
+- ❌ **偷懒版（禁止）**：`A woman wearing the reference swimsuit walking by a resort pool, smiling, warm sunlight, 35mm film.`
+- ✅ **导演级示范**：`Candid editorial fashion photograph of a sun-kissed Mediterranean woman in her late 20s with light sun freckles across her nose and shoulders, effortlessly messy damp low bun with loose strands catching golden backlight, natural athletic-curvy build, wearing the exact reference swimsuit. Captured mid-turn walking along a weathered sunlit limestone pool terrace, weight shifted onto her front foot, one hand casually shielding her eyes from strong late-afternoon sun while the other holds a slightly rumpled sheer linen wrap, squinting slightly with a genuine unposed half-smile gazing off-camera to the left. Foreground corner softly framed by out-of-focus palm frond, crisp dappled palm shadows falling diagonally across her collarbone and the warm stone wall behind her, glistening saltwater sheen and authentic visible skin pores on shoulders. Shot on 35mm Kodak Portra 400 with a 50mm f/2 lens, natural sunlight contrast, subtle organic film grain, no airbrushed skin, no plastic sheen, no posed catalog stare, no HDR over-sharpening.`
+
+---
+
+## 二、Flow 资产长期复利 5 条铁律（决定素材能不能进 PS 长期复利）
 
 1. **空景必须锁死“无人 + 明确留白”**：写清 `strictly no people, no humans, no text` 及留白方位（`generous clean negative space on the right/left third`），才能无缝安放真人模特与杂志排版。
 2. **标准光位方便真人合成**：统一采用 3 套常用光位——左上暖阳（`warm sunlight from upper-left`）、右上暖阳（`upper-right`）、柔和散射无强影（`soft diffused shadowless daylight`），入库时写进文件名 `SunUL / SunUR / Soft`。
@@ -14,7 +35,7 @@
 
 ---
 
-## 二、6 大类可复用提示词公式（自由替换 `[创意变量]`）
+## 三、6 大类可复用提示词公式（自由替换 `[创意变量]`）
 
 ### 1. 纯空景高氛围背景（`BG` — 跨款永久复用）
 **公式**：
@@ -44,17 +65,20 @@
 **公式（俯拍波光泳池/海面表头）**：
 `Top-down aerial drone photograph looking straight down at [清透松石绿度假泳池波光 / 渐层浅海浪花泡沫], clean rhythmic water caustic ripples spanning full width with subtle focal interest near center-right, crisp sunlit aquatic reflections, 35mm film grain, no hard pool walls, no text, 21:9`
 
-### 5. 差异化动作与卖点交互演示（`POSE` / `DEMO` — 挂载精修商品参考图）
-**强制忠实度锁死后缀**（每次必须附加在提示词末尾）：
-`Keep the exact garment design, silhouette, print/pattern scale, color tones, hardware clasps/beads/trims, and strap construction 100% faithful to the reference product without inventing or altering any garment details.`
+### 5. 差异化动作、双人互动与卖点交互演示（`POSE` / `DEMO` — 挂载精修商品参考图）
+> 生成以下任何一类时，**必须先套用第一节的「6 维去 AI 感法则」**（写全选角、微表情/视线、重心受力、前中后景、斑驳光影与真实皮肤质感），再拼入下方动作骨架与强制忠实度锁死后缀。
 
-**6 类防雷同动作指令骨架**：
-- **手部交互演示卖点（`DEMO`）**：`Close-up candid lifestyle shot of model wearing the exact reference garment, naturally using her fingers to [gently lift the skirt hem revealing the built-in briefs / pull and adjust the side-tie bow / stretch the ruched waist slightly / reveal the removable inner bra pad], warm sunlit natural skin, shallow depth of field, 4:3`
-- **多身材闺蜜故事（`POSE`）**：`Candid 35mm editorial beach photograph of three joyful women of diverse body types (petite, mid-size curvy, and plus-size) laughing together in complementary colorways of the exact reference garment beside [vintage pickup truck / poolside cabanas / coastal stone steps], authentic smiles, 16:9`
-- **Swim-to-Street 转场（`POSE`）**：`Full-body candid walking shot of model wearing the exact reference swimsuit paired with [sheer cream linen sarong / open white oversized beach shirt / light-wash relaxed denim], walking barefoot down sunlit coastal steps, head-to-toe uncropped with margin, 3:4`
-- **出水动态抓拍（`POSE`）**：`Dynamic sunlit poolside candid shot of model emerging from turquoise water with sparkling droplets on skin, laughing naturally with hair swept back, proving secure fit and quick-dry comfort, 35mm film grain, 4:3`
-- **露背/系带雕塑感回眸（`POSE`）**：`Over-the-shoulder three-quarter back view portrait highlighting the exact halter bow / crisscross straps / open back fit against sunlit coastal scenery, 3:4`
-- **强道具首屏互动（`POSE`）**：`Editorial full-body shot interacting naturally with [striped beach parasol / vintage surfboard / red-and-white striped picnic towel & watermelon / woven basket], dynamic asymmetric pose leaving clear negative space for typography, 3:4`
+**强制忠实度 + 去 AI 感锁死后缀**（每次必须附加在提示词末尾）：
+`Keep the exact garment design, silhouette, print/pattern scale, color tones, hardware clasps/beads/trims, and strap construction 100% faithful to the reference product without inventing or altering any garment details. Visible natural skin texture, subtle organic 35mm film grain, no airbrushed skin, no plastic sheen, no stock-photo posed stare, no HDR over-sharpening.`
+
+**7 类防雷同高表现力动作指令骨架**：
+- **双人正背/双色巨幅同框（`POSE` · 适配 M1+M2 巨幅首屏）**：`Full-body high-fashion editorial campaign photograph of two distinct sun-kissed women (one athletic-slim with slicked-back wet hair facing three-quarters front with weight on her hip, the other warm-toned curvy with messy windswept waves turned three-quarters back looking over her shoulder) wearing complementary colorways of the exact reference swimsuit on a sunlit Mediterranean stone terrace overlooking deep cobalt sea, sharing an unposed relaxed moment without stiff catalog staring, crisp afternoon sunlight from upper-left casting diagonal architectural shadows, generous open sky at top for masthead typography, full head-to-toe uncropped with margin, 3:4 or 4:5`
+- **手部交互演示卖点（`DEMO`）**：`Close-up candid lifestyle photograph with authentic sun-kissed skin pores and slight saltwater sheen, model wearing the exact reference garment outdoors by a sunlit stone pool, naturally using her fingers to [gently lift the skirt hem revealing the built-in briefs / pull and adjust the side-tie bow / pinch-stretch the ruched waist / reveal the removable inner bra pad], dappled leaf shadows across waist and arm, shallow depth of field 50mm f/2, 4:3`
+- **多身材闺蜜真实互动（`POSE`）**：`Candid 35mm editorial beach photograph of two to three joyful women of genuinely diverse body types (petite athletic, natural mid-size curvy, and confident plus-size with authentic unretouched body contours) caught mid-laugh looking at each other rather than staring at the camera beside [weathered coral pickup truck / poolside cabanas / coastal limestone steps], wearing complementary colorways of the exact reference garment, dappled golden-hour sunlight, tousled windblown hair, 16:9`
+- **Swim-to-Street 转场（`POSE`）**：`Full-body candid walking editorial shot of a lightly freckled Mediterranean model wearing the exact reference swimsuit effortlessly layered with [sheer rumpled cream linen sarong / unbuttoned crisp white cotton shirt / relaxed light-wash denim], captured mid-stride descending weathered sunlit stone resort steps overlooking the sea, one hand brushing windblown hair back while gazing off-camera with a relaxed half-smile, head-to-toe uncropped with margin, 3:4`
+- **出水动态抓拍（`POSE`）**：`Dynamic candid sunlit poolside shot of model emerging from sparkling turquoise water with glistening water droplets and wet strands of hair slicked across shoulders, squinting slightly against bright overhead sun with a spontaneous natural laugh, slight motion softness in water splashes proving secure stay-put fit, 4:3`
+- **露背/系带雕塑感回眸（`POSE`）**：`Over-the-shoulder three-quarter back view editorial portrait against weathered sun-warmed stone wall with crisp dappled palm shadows across bare back and shoulders, natural skin sheen and subtle freckles, chin resting softly toward shoulder gazing away from camera, highlighting exact halter bow / crisscross straps, 3:4`
+- **强道具生活情绪大片（`POSE`）**：`Editorial full-body candid shot naturally interacting with [striped vintage parasol / weathered wooden surfboard / rumpled red-and-white striped picnic towel with sliced watermelon / French lemon mesh tote], asymmetric relaxed posture with one knee bent and genuine off-camera gaze, leaving clear negative space for editorial typography, 3:4`
 
 ### 6. 高触感面料物理肌理横幅（`MAC` — 挂载实拍 3D/微距图）
 **公式**：
@@ -62,7 +86,7 @@
 
 ---
 
-## 三、Flow 实操路由与原生分层工作流
+## 四、Flow 实操路由与原生分层工作流
 
 1. **工具选择**：优先使用已配置的 `gflow` CLI 或 `egolite` 浏览器操作 `https://flow.google.com/`（当内置浏览器因认证页安全策略拦截参考图上传时，切勿硬闯，直接走 `egolite` / `gflow`）。
 2. **并行提速**：规划好单款 `pose_ledger.csv` 缺口后，一次性连续提交全部空景、道具、动作与微距任务（或开启 Flow 智能体模式并行出图），统一筛选下载 2K 高清原图。
